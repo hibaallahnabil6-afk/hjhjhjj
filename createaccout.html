@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+<h2>Create Account</h2>
+
+Nom
+<input type="text" id="nom"><br><br>
+
+Prénom
+<input type="text" id="prenom"><br><br>
+
+Age
+<input type="number" id="age"><br><br>
+
+Pseudo
+<input type="text" id="pseudo"><br><br>
+
+Email
+<input type="email" id="email"><br><br>
+
+Mot de passe
+<input type="password" id="password"><br><br>
+
+Confirmer mot de passe
+<input type="password" id="confirmer"><br><br>
+
+Couleur
+<select id="couleur">
+    <option value="red">Red</option>
+    <option value="blue">Blue</option>
+    <option value="green">Green</option>
+</select>
+
+<br><br>
+
+<button onclick="ajouter()">
+Créer
+</button>
+
+<ul id="erreurs" style="color:red"></ul>
+
+<script src="createAccount.js"></script>
+</body>
+</html>
